@@ -1,0 +1,43 @@
+#
+#   ▒█████   ██▀███   ██▓     ▒█████   ██ ▄█▀
+# ▒██▒  ██▒▓██ ▒ ██▒▓██▒    ▒██▒  ██▒ ██▄█▒
+# ▒██░  ██▒▓██ ░▄█ ▒▒██░    ▒██░  ██▒▓███▄░
+# ▒██   ██░▒██▀▀█▄  ▒██░    ▒██   ██░▓██ █▄
+# ░ ████▓▒░░██▓ ▒██▒░██████▒░ ████▓▒░▒██▒ █▄
+# ░ ▒░▒░▒░ ░ ▒▓ ░▒▓░░ ▒░▓  ░░ ▒░▒░▒░ ▒ ▒▒ ▓▒
+#   ░ ▒ ▒░   ░▒ ░ ▒░░ ░ ▒  ░  ░ ▒ ▒░ ░ ░▒ ▒░
+# ░ ░ ░ ▒    ░░   ░   ░ ░   ░ ░ ░ ▒  ░ ░░ ░
+#     ░ ░     ░         ░  ░    ░ ░  ░  ░
+#                                for Omarchy
+mode                 = "dark"
+#
+accent               = "#ff81fb"
+selection            = "#994cb7"
+selection_foreground = "#f4e4ba"
+muted                = "#6272a4"
+#
+background           = "#1a1b26"
+dark_background      = "#13141c"
+darker_background    = "#0e0e14"
+lighter_background   = "#44475a"
+#
+foreground           = "#c0d6e4"
+dark_foreground      = "#bd93f9"
+light_foreground     = "#e6d6f5"
+bright_foreground    = "#f8f8f2"
+#
+red                  = "#ff5555"
+yellow               = "#f1fa8c"
+orange               = "#ffb86c"
+green                = "#14ff80"
+cyan                 = "#8be9fd"
+blue                 = "#bd93ff"
+magenta              = "#ff51a8"
+brown                = "#a39514"  # brown = "#bd93ff"
+#
+bright_red           = "#ff0089"
+bright_yellow        = "#f7fcbd"
+bright_green         = "#82fba0"
+bright_cyan          = "#bcf3ff"
+bright_blue          = "#dcc6ff"
+bright_magenta       = "#ff9cce"

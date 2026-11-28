@@ -69,7 +69,7 @@
         "button.hoverBackground": "{{ accent }}",
         "button.secondaryForeground": "{{ foreground }}",
         "button.secondaryBackground": "{{ muted }}",
-        "button.secondaryHoverBackground": "{{ background }}",
+        "button.secondaryHoverBackground": "{{ background }}80",
         "button.border": "{{ accent }}20",
         "checkbox.background": "{{ background }}",
         "checkbox.foreground": "{{ foreground }}",
@@ -135,7 +135,7 @@
         "tree.indentGuidesStroke": "{{ muted }}",
         "tree.inactiveIndentGuidesStroke": "{{ muted }}60",
         "tree.tableColumnsBorder": "{{ muted }}",
-        "tree.tableOddRowsBackground": "{{ background }}40",
+        "tree.tableOddRowsBackground": "{{ background }}20",
 
         "activityBar.background": "{{ background }}",
         "activityBar.dropBorder": "{{ accent }}",
@@ -145,7 +145,7 @@
         "activityBarBadge.background": "{{ accent }}",
         "activityBarBadge.foreground": "{{ background }}",
         "activityBar.activeBorder": "{{ accent }}",
-        "activityBar.activeBackground": "{{ background }}40",
+        "activityBar.activeBackground": "{{ background }}80",
 
         "sideBar.background": "{{ background }}",
         "sideBar.foreground": "{{ foreground }}",
@@ -211,7 +211,7 @@
         "editorCursor.background": "{{ background }}",
         "editorCursor.foreground": "{{ bright_foreground }}",
         "editor.selectionBackground": "{{ selection }}60",
-        "editor.selectionForeground": "{{ foreground }}",
+        "editor.selectionForeground": "{{ selection_foreground }}",
         "editor.inactiveSelectionBackground": "{{ selection }}30",
         "editor.selectionHighlightBackground": "{{ accent }}20",
         "editor.selectionHighlightBorder": "{{ accent }}40",
@@ -230,8 +230,8 @@
         "searchEditor.findMatchBackground": "{{ yellow }}40",
         "searchEditor.findMatchBorder": "{{ yellow }}",
         "editor.hoverHighlightBackground": "{{ accent }}20",
-        "editor.lineHighlightBackground": "{{ background }}60",
-        "editor.lineHighlightBorder": "{{ background }}00",
+        "editor.lineHighlightBackground": "{{ mix background foreground 6% }}",
+        "editor.lineHighlightBorder": "{{ mix background foreground 30% }}",
         "editorLink.activeForeground": "{{ accent }}",
     "editor.rangeHighlightBackground": "{{ accent }}10",
         "editor.rangeHighlightBorder": "{{ accent }}20",
@@ -392,7 +392,7 @@
 
         "merge.currentContentBackground": "{{ cyan }}20",
         "merge.currentHeaderBackground": "{{ cyan }}40",
-    "merge.incomingContentBackground": "{{ green }}20",
+        "merge.incomingContentBackground": "{{ green }}20",
         "merge.incomingHeaderBackground": "{{ green }}40",
         "merge.commonContentBackground": "{{ muted }}20",
         "merge.commonHeaderBackground": "{{ muted }}40",
@@ -400,11 +400,11 @@
         "editorOverviewRuler.currentContentForeground": "{{ cyan }}",
         "editorOverviewRuler.incomingContentForeground": "{{ green }}",
         "editorOverviewRuler.commonContentForeground": "{{ muted }}",
-    "mergeEditor.change.background": "{{ accent }}15",
+        "mergeEditor.change.background": "{{ accent }}15",
         "mergeEditor.change.word.background": "{{ accent }}30",
-    "mergeEditor.conflict.handledUnfocused.border": "{{ green }}80",
+        "mergeEditor.conflict.handledUnfocused.border": "{{ green }}80",
         "mergeEditor.conflict.handled.minimapOverViewRuler": "{{ green }}",
-    "mergeEditor.conflict.unhandledUnfocused.border": "{{ yellow }}80",
+        "mergeEditor.conflict.unhandledUnfocused.border": "{{ yellow }}80",
         "mergeEditor.conflict.unhandled.minimapOverViewRuler": "{{ yellow }}",
         "mergeEditor.conflictingLines.background": "{{ yellow }}15",
         "mergeEditor.changeBase.background": "{{ muted }}20",
@@ -525,7 +525,7 @@
         "keybindingLabel.border": "{{ muted }}",
         "keybindingLabel.bottomBorder": "{{ muted }}",
         "keybindingTable.headerBackground": "{{ background }}",
-        "keybindingTable.rowsBackground": "{{ background }}40",
+        "keybindingTable.rowsBackground": "{{ background }}20",
 
         "terminal.background": "{{ background }}",
         "terminal.foreground": "{{ foreground }}",
@@ -591,7 +591,7 @@
         "testing.message.error.decorationForeground": "{{ red }}",
         "testing.message.error.lineBackground": "{{ red }}15",
         "testing.message.info.decorationForeground": "{{ accent }}",
-    "testing.message.info.lineBackground": "{{ accent }}15",
+        "testing.message.info.lineBackground": "{{ accent }}15",
 
         "welcomePage.background": "{{ background }}",
         "welcomePage.tileBackground": "{{ background }}",
@@ -622,7 +622,7 @@
         "settings.checkboxBackground": "{{ background }}",
         "settings.checkboxForeground": "{{ foreground }}",
         "settings.checkboxBorder": "{{ muted }}",
-        "settings.rowHoverBackground": "{{ background }}",
+        "settings.rowHoverBackground": "{{ background }}60",
         "settings.textInputBackground": "{{ background }}",
         "settings.textInputForeground": "{{ foreground }}",
         "settings.textInputBorder": "{{ muted }}",
@@ -708,7 +708,7 @@
         "notebook.cellStatusBarItemHoverBackground": "{{ muted }}",
         "notebook.cellToolbarSeparator": "{{ muted }}",
         "notebook.cellEditorBackground": "{{ background }}",
-        "notebook.focusedCellBackground": "{{ background }}60",
+        "notebook.focusedCellBackground": "{{ background }}80",
         "notebook.focusedCellBorder": "{{ accent }}",
         "notebook.focusedEditorBorder": "{{ accent }}",
         "notebook.inactiveFocusedCellBorder": "{{ muted }}",
@@ -1256,10 +1256,10 @@
         },
         {
             "name": "Python Self",
-      "scope": [
-        "variable.parameter.function.language.special.self.python"
-      ],
-      "settings": { "foreground": "{{ foreground }}" }
+            "scope": [
+              "variable.parameter.function.language.special.self.python"
+            ],
+            "settings": { "foreground": "{{ foreground }}" }
         },
         {
             "name": "Python Magic",

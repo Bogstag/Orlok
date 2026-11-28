@@ -1,0 +1,170 @@
+#
+# ▓█████▄  ██▀███   ▄▄▄       ▄████▄   █    ██  ██▓    ▄▄▄
+# ▒██▀ ██▌▓██ ▒ ██▒▒████▄    ▒██▀ ▀█   ██  ▓██▒▓██▒   ▒████▄
+# ░██   █▌▓██ ░▄█ ▒▒██  ▀█▄  ▒▓█    ▄ ▓██  ▒██░▒██░   ▒██  ▀█▄
+# ░▓█▄   ▌▒██▀▀█▄  ░██▄▄▄▄██ ▒▓▓▄ ▄██▒▓▓█  ░██░▒██░   ░██▄▄▄▄██
+# ░▒████▓ ░██▓ ▒██▒ ▓█   ▓██▒▒ ▓███▀ ░▒▒█████▓ ░██████▒▓█   ▓██▒
+#  ▒▒▓  ▒ ░ ▒▓ ░▒▓░ ▒▒   ▓▒█░░ ░▒ ▒  ░░▒▓▒ ▒ ▒ ░ ▒░▓  ░▒▒   ▓▒█░
+#  ░ ▒  ▒   ░▒ ░ ▒░  ▒   ▒▒ ░  ░  ▒   ░░▒░ ░ ░ ░ ░ ▒  ░ ▒   ▒▒ ░
+#  ░ ░  ░   ░░   ░   ░   ▒   ░         ░░░ ░ ░   ░ ░    ░   ▒
+#    ░       ░           ░  ░░ ░         ░         ░  ░     ░  ░
+#  ░                         ░
+#                                                    for Omarchy
+#
+mode               = "dark"
+# ersor
+# region MARK: Omarchy Colours
+# Dracula semantic palette for Omarchy v4.
+# First prio, get all Omarchy names.
+accent             = "#bd93f9"  # Purple
+selection          = "#44475a"  # Text selection
+muted              = "#6272a4"  # Comment / Current Line
+#
+background         = "#282a36"
+dark_background    = "#21222c"
+darker_background  = "#191a21"
+lighter_background = "#424450"
+#
+bright_foreground  = "#ffffff"
+dark_foreground    = "#6272a4"  # Buttons
+foreground         = "#f8f8f2"
+light_foreground   = "#f8f8f2"
+#
+blue               = "#bd93f9"
+brown              = "#a39514"  # Warnings, notifications
+cyan               = "#8be9fd"  # Classes, types, support, regex
+green              = "#50fa7b"  # Functions, methods, inherited classes
+magenta            = "#ff79c6"  # Keywords, storage types
+orange             = "#ffb86c"  # Numbers, constants, booleans
+red                = "#ff5555"  # Errors, warnings, deletion
+yellow             = "#f1fa8c"
+#
+bright_blue        = "#d6acff"  # AnsiBrightBlue
+bright_cyan        = "#a4ffff"  # AnsiBrightCyan
+bright_green       = "#69ff94"  # AnsiBrightGreen
+bright_magenta     = "#ff92df"  # AnsiBrightMagenta
+bright_red         = "#ff6e6e"  # AnsiBrightRed
+bright_yellow      = "#ffffa5"  # AnsiBrightYellow
+
+# region MARK: Dracula
+# Palette (Dracula spec)
+background_light = "#343746"
+# endregion
+
+# region MARK: Functional Colours
+# (Dracula spec)
+functional_red                        = "#de5735"                                      # Critical actions, alerts
+functional_orange                     = "#a39514"                                      # Warnings, notifications
+functional_green                      = "#089108"                                      # Success states
+functional_cyan                       = "#0081d6"                                      # Information, links
+functional_purple                     = "#815cd6"                                      # Focus indicators
+# endregion
+#
+# region MARK: Cursor
+# Dracula UI Elements
+LineHighlightColor                    = "#353747"                                      # Line-highlight
+NonTextCharacterColor                 = "#3e404a"                                      # Invisible
+# endregion
+#
+# region MARK: VSCode
+# Dracula Extended Colours
+# Theme Color (Reference: https://code.visualstudio.com/api/references/theme-color)
+2d2d31_editor_lineHighlightBackground = "#2d2d31"
+616163_editor_lineHighlightBorder     = "#616163"
+# endregion
+#
+# region MARK: Omarchy
+# Color TOML Extended
+hyprland_active_border                = "cyan blue 45deg"
+hyprland_active_border_Hhex           = "rgba(#df72caee) rgba(#ff92dfee)"
+hyprland_active_border_dec            = "rgba(8, 145, 8, 238) rgba(40, 177, 29, 238)"
+hyprland_active_border_hex            = "rgba(df72caee) rgba(ff92dfee)"
+hyprland_inactive_border              = "rgba(424450aa)"
+hyprland_inactive_border_dec          = "rgb(66, 68, 80)"
+hyprland_inactive_border_dec4         = "rgba(68,71,90,0.8)"
+# "rgba(8, 145, 8, 238)"    => rgb(255, 146, 223)
+# "rgba(40, 177, 29, 238)"  => rgb(223, 114, 202)
+# endregion
+
+block_caret = "#999a9e"
+
+# VSCode Dracula Extended Colors
+"accent10"            = "#bd93f910"
+"accent15"            = "#bd93f915"
+"accent20"            = "#bd93f920"
+"accent30"            = "#bd93f930"
+"accent40"            = "#bd93f940"
+"accent60"            = "#bd93f960"
+"accent80"            = "#bd93f980"
+"background00"        = "#282a3600"
+"background20"        = "#282a3620"
+"background40"        = "#282a3640"
+"background60"        = "#282a3660"
+"background80"        = "#282a3680"
+"backgroundc0"        = "#282a36c0"
+"blue00"              = "#BD93F900"
+"blue10"              = "#BD93F910"
+"blue15"              = "#BD93F915"
+"blue20"              = "#BD93F920"
+"blue30"              = "#BD93F930"
+"blue40"              = "#BD93F940"
+"blue60"              = "#BD93F960"
+"blue80"              = "#BD93F980"
+"bright_foreground1a" = "#ffffff1a"
+"bright_foreground40" = "#ffffff40"
+"bright_foreground45" = "#ffffff45"
+"cyan00"              = "#8be9fd00"
+"cyan20"              = "#8BE9FD20"
+"cyan30"              = "#8BE9FD30"
+"cyan40"              = "#8BE9FD40"
+"cyan60"              = "#8BE9FD60"
+"cyan80"              = "#8BE9FD80"
+"dark_background80"   = "#21222c80"
+"dark_foreground00"   = "#6272A400"
+"dark_foreground10"   = "#6272A410"
+"dark_foreground20"   = "#6272A420"
+"dark_foreground30"   = "#6272A430"
+"dark_foreground40"   = "#6272A440"
+"dark_foreground60"   = "#6272A460"
+"dark_foreground80"   = "#6272A480"
+"green00"             = "#50fa7b00"
+"green15"             = "#50fa7b15"
+"green20"             = "#50fa7b20"
+"green30"             = "#50fa7b30"
+"green40"             = "#50fa7b40"
+"green60"             = "#50fa7b60"
+"green80"             = "#50fa7b80"
+"magenta30"           = "#FF79C630"
+"magenta60"           = "#FF79C660"
+"muted20"             = "#6272a420"
+"muted30"             = "#6272a430"
+"muted40"             = "#6272a440"
+"muted60"             = "#6272a440"
+"muted80"             = "#6272a480"
+"orange15"            = "#FF92DF15"
+"orange30"            = "#FFB86C30"
+"orange60"            = "#FFB86C60"
+"orange80"            = "#FFB86C80"
+"red00"               = "#FF555500"
+"red15"               = "#ff555515"
+"red20"               = "#FF555520"
+"red30"               = "#FF555530"
+"red4d"               = "#ff55554d"
+"red50"               = "#ff555550"
+"red80"               = "#ff555580"
+"red99"               = "#ff555599"
+"selection30"         = "#44475a30"
+"selection60"         = "#44475a60"
+"selection80"         = "#44475a80"
+"yellow00"            = "#F1FA8C00"
+"yellow15"            = "#F1FA8C15"
+"yellow20"            = "#F1FA8C20"
+"yellow25"            = "#F1FA8C25"
+"yellow30"            = "#F1FA8C30"
+"yellow40"            = "#F1FA8C40"
+"yellow60"            = "#F1FA8C60"
+"yellow80"            = "#F1FA8C80"
+
+# Other Colors
+ff00004d = "#ff00004d"
+ff000099 = "#ff000099"

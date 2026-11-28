@@ -8,7 +8,7 @@
 [ConvertSource2Tpl]
   description = "Generate templates from source by using dracula theme"
   run         = [
-    "rm --force ./tpl/*",
+    "rm --force ./dist/tpl/*",
     "node utils/swapper.ts ./theme/colors.dracula.all.toml ./source",
   ]
 

@@ -37,6 +37,7 @@
   "rules": {
     "eslint/func-style": ["error", "declaration"],
     "eslint/no-console": ["warn", { "allow": ["info", "error"] }],
+    "eslint/one-var": "allow",
     "eslint/sort-imports": [
       "allow",
       { "allowSeparatedGroups": true }
@@ -66,8 +67,11 @@
         ]
       }
     ],
+    "no-continue": "warn",
+    "node/no-sync": "allow",
     "node/no-top-level-await": "allow",
     "oxc/no-async-await": "allow",
+    "oxc/no-optional-chaining": "off",
     "sort-imports": "allow",
     "sort-keys": [
       "error",
@@ -75,6 +79,15 @@
       { "caseSensitive": true, "minKeys": 2, "natural": false }
     ],
     "sort-vars": "error",
+    "typescript/no-magic-numbers": [
+      "error",
+      {
+        "ignoreArrayIndexes": true,
+        "ignoreClassFieldInitialValues": true,
+        "ignoreDefaultValues": true,
+        "ignoreEnums": true
+      }
+    ],
     "typescript/prefer-readonly-parameter-types": "allow"
   }
 }

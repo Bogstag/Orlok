@@ -1,0 +1,38 @@
+# Orlok
+theme:
+  activeBorderColor:
+    - "#ff79c6"
+    - bold
+  cherryPickedCommitBgColor:
+    - "#8be9fd"
+
+  cherryPickedCommitFgColor:
+    - "#6272a4"
+
+  defaultFgColor:
+    - "#f8f8f2"
+
+  inactiveBorderColor:
+    - "#8be9fd"
+
+  inactiveViewSelectedLineBgColor:
+    - bold
+
+  markedBaseCommitBgColor:
+    - "#f1fa8c"
+
+  markedBaseCommitFgColor:
+    - "#8be9fd"
+
+  optionsTextColor:
+    - "#6272a4"
+
+  searchingActiveBorderColor:
+    - "#8be9fd"
+    - bold
+
+  selectedLineBgColor:
+    - "#6272a4"
+
+  unstagedChangesColor:
+    - "#ff5555"

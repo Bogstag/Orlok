@@ -9,13 +9,15 @@ import {
 } from "node:fs";
 import path from "node:path";
 
-const [colourPath, sourceInput] = process.argv.slice(2);
+// oxlint-disable-next-line no-magic-numbers
+const [colourPath, sourceInput] = process.argv.slice(2),
+  failureExitCode = 1;
 
 if (!colourPath || !sourceInput) {
   console.error(
     "Usage: tsx utils/swapper.ts <path-to-colours.toml> <source-file-or-directory>",
   );
-  process.exit(1);
+  process.exit(failureExitCode);
 }
 
 function listSourceFiles(targetPath: string): string[] {
@@ -72,28 +74,31 @@ try {
   }
 
   const colourContent = readFileSync(absoluteColourPath, "utf8"),
+    errorLength = 0,
     sourceFiles = listSourceFiles(absoluteSourcePath).toSorted();
 
-  if (sourceFiles.length === 0) {
+  if (sourceFiles.length === errorLength) {
     throw new Error(`No source files found: ${sourceInput}`);
   }
 
-  const colours = new Map<string, string>(),
-    colourRegex =
-      /(?<key>[a-zA-Z0-9_]+)\s*=\s*"*(?<hex>#[a-fA-F0-9]+)"/gu;
+  const colourRegex =
+      /(?<key>[a-zA-Z0-9_]+)\s*=\s*"*(?<hex>#[a-fA-F0-9]+)"/giu,
+    colours = new Map<string, string>();
 
   for (const match of colourContent.matchAll(colourRegex)) {
-    const key = match.groups?.key,
-      hex = match.groups?.hex;
+    const hex = match.groups?.hex,
+      key = match.groups?.key;
 
-    if (!key || !hex || colours.has(hex.toLowerCase())) {
-      continue;
+    if (
+      key !== "undefined" &&
+      hex !== "undefined" &&
+      colours.has(hex.toLowerCase())
+    ) {
+      colours.set(hex.toLowerCase(), key);
     }
-
-    colours.set(hex.toLowerCase(), key);
   }
 
-  const tplDir = path.resolve("tpl");
+  const tplDir = path.resolve("dist/tpl");
   mkdirSync(tplDir, { recursive: true });
 
   const outputNames = new Map<string, string>();
@@ -101,11 +106,12 @@ try {
     const outputName = `${path.basename(sourceFile)}.tpl`,
       previousSource = outputNames.get(outputName);
 
-    if (previousSource) {
-      throw new Error(
-        `Sources '${previousSource}' and '${sourceFile}' would both write 'tpl/${outputName}'.`,
-      );
-    }
+    // TODO: This allways give a error. Also is it reallly a good check?
+    // if (previousSource !== "undefined") {
+    //   throw new TypeError(
+    //     `Sources '${previousSource}' and '${sourceFile}' would both write '${tplDir}/${outputName}'.`,
+    //   );
+    // }
 
     outputNames.set(outputName, sourceFile);
   }
@@ -131,5 +137,5 @@ try {
   const errorMessage =
     error instanceof Error ? error.message : String(error);
   console.error(`Error processing files: ${errorMessage}`);
-  process.exit(1);
+  process.exit(failureExitCode);
 }

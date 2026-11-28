@@ -4,11 +4,11 @@ Official syntax highlighting and design specification for the Dracula Theme ecos
 
 ## Overview
 
-Dracula is a comprehensive dark color scheme designed for code editors, terminal emulators, and applications across multiple platforms. The project delivers a unified visual experience that minimizes context switching and enhances productivity.
+Dracula is a comprehensive dark colour scheme designed for code editors, terminal emulators, and applications across multiple platforms. The project delivers a unified visual experience that minimizes context switching and enhances productivity.
 
 - **Dracula Classic:** Original dark theme (_Dracula Theme_);
 
-## Color Palette
+## Colour Palette
 
 **Dracula Classic:**
 
@@ -29,17 +29,17 @@ Dracula is a comprehensive dark color scheme designed for code editors, terminal
 
 ### Current Line Rendering
 
-`Current Line` and `Comment` intentionally share the same semantic color in both classic variants. In editors that support alpha blending, use the `Current Line` token as a translucent overlay on top of the background.
+`Current Line` and `Comment` intentionally share the same semantic colour in both classic variants. In editors that support alpha blending, use the `Current Line` token as a translucent overlay on top of the background.
 
-If the target editor only supports an opaque (solid) line highlight, use these fallback line-highlight colors:
+If the target editor only supports an opaque (solid) line highlight, use these fallback line-highlight colours:
 
 - **Dracula Classic**: `#353747` (same fallback used in [dracula/cursor](https://github.com/dracula/cursor/blob/main/dev/src/classic.yml));
 
 These fallback values are implementation guidance for line highlight rendering only. They do not add new syntax tokens to the official palette.
 
-## ANSI Color Palette
+## ANSI Colour Palette
 
-For terminal applications, Dracula also defines ANSI colors.
+For terminal applications, Dracula also defines ANSI colours.
 
 **Dracula Classic:**
 
@@ -62,7 +62,7 @@ For terminal applications, Dracula also defines ANSI colors.
 | **AnsiBrightCyan**    | `#A4FFFF` | 164, 255, 255 |
 | **AnsiBrightWhite**   | `#FFFFFF` | 255, 255, 255 |
 
-## UI Color Palette
+## UI Colour Palette
 
 **Dracula Classic:**
 
@@ -74,9 +74,9 @@ For terminal applications, Dracula also defines ANSI colors.
 | **Background Dark**               | `#21222C` | 33, 34, 44 | 235°, 14%, 15% |
 | **Background Darker**             | `#191A21` | 25, 26, 33 | 232°, 14%, 11% |
 
-### Functional Colors
+### Functional Colours
 
-UI-specific colors for interactive elements, borders, and indicators. **Do not use in editor or terminal applications.**
+UI-specific colours for interactive elements, borders, and indicators. **Do not use in editor or terminal applications.**
 
 | Token                 | Hex       | RGB          | HSL             | Usage                    |
 | --------------------- | --------- | ------------ | --------------- | ------------------------ |
@@ -188,7 +188,7 @@ body {
 
 ### Special Rules
 
-1. **Braces and Parentheses**: Should match the foreground color of the currently scoped position:
+1. **Braces and Parentheses**: Should match the foreground colour of the currently scoped position:
    - `Purple` for headings;
    - `Foreground` for regular text;
 
@@ -201,14 +201,14 @@ body {
 ### Accessibility Standards
 
 - Maintain **4.5:1 minimum contrast ratio** (WCAG 2.1 Level AA);
-- Ensure color is not the sole means of conveying information;
-- Test against common color vision deficiencies.
+- Ensure colour is not the sole means of conveying information;
+- Test against common colour vision deficiencies.
 
 ### Consistency Requirements
 
 1. **Priority Order**: Follow token classification hierarchy;
-2. **Fallback Handling**: Use foreground color for unrecognized tokens;
-3. **Semantic Consistency**: Same meaning = same color across languages;
+2. **Fallback Handling**: Use foreground colour for unrecognized tokens;
+3. **Semantic Consistency**: Same meaning = same colour across languages;
 4. **Reference Implementation**: [dracula/cursor](https://github.com/dracula/cursor).
 
 ### Testing Methodology
@@ -251,7 +251,7 @@ const Dracula = new Vampire({
 
 ### Visual Hierarchy
 
-Apply colors based on functional importance and user interaction patterns:
+Apply colours based on functional importance and user interaction patterns:
 
 - **High Priority**: Interactive elements, errors, primary actions;
 - **Medium Priority**: Secondary content, navigation, labels;
@@ -261,13 +261,13 @@ Apply colors based on functional importance and user interaction patterns:
 
 #### Borders and Separators
 
-- Subtle borders: Use `Current Line` color;
-- Interactive borders: Use functional colors;
+- Subtle borders: Use `Current Line` colour;
+- Interactive borders: Use functional colours;
 - Focus rings: `Functional Purple` or appropriate accent.
 
 #### Shadows and Depth
 
-- Shadow color should harmonize with background;
+- Shadow colour should harmonize with background;
 - Avoid shadows darker than supporting surface;
 - Use elevation sparingly to maintain theme coherence.
 
@@ -312,7 +312,7 @@ That's why the community is essential for this project to keep evolving.
    ```
 
 2. **Follow the specification**
-   - Use exact color values from this specification;
+   - Use exact colour values from this specification;
    - Implement syntax highlighting rules consistently;
    - Test with provided code samples.
 
@@ -336,7 +336,7 @@ Website updates are usually published in batches alongside other implementations
 
 ### Quality Standards
 
-- **Color Accuracy**: Use exact hex values from specification;
+- **Colour Accuracy**: Use exact hex values from specification;
 - **Coverage**: Support all major syntax categories;
 - **Documentation**: Clear installation and usage instructions;
 - **Testing**: Validate against multiple code samples;

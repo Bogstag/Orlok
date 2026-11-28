@@ -1,0 +1,186 @@
+#
+# ▓█████▄  ██▀███   ▄▄▄       ▄████▄   █    ██  ██▓    ▄▄▄
+# ▒██▀ ██▌▓██ ▒ ██▒▒████▄    ▒██▀ ▀█   ██  ▓██▒▓██▒   ▒████▄
+# ░██   █▌▓██ ░▄█ ▒▒██  ▀█▄  ▒▓█    ▄ ▓██  ▒██░▒██░   ▒██  ▀█▄
+# ░▓█▄   ▌▒██▀▀█▄  ░██▄▄▄▄██ ▒▓▓▄ ▄██▒▓▓█  ░██░▒██░   ░██▄▄▄▄██
+# ░▒████▓ ░██▓ ▒██▒ ▓█   ▓██▒▒ ▓███▀ ░▒▒█████▓ ░██████▒▓█   ▓██▒
+#  ▒▒▓  ▒ ░ ▒▓ ░▒▓░ ▒▒   ▓▒█░░ ░▒ ▒  ░░▒▓▒ ▒ ▒ ░ ▒░▓  ░▒▒   ▓▒█░
+#  ░ ▒  ▒   ░▒ ░ ▒░  ▒   ▒▒ ░  ░  ▒   ░░▒░ ░ ░ ░ ░ ▒  ░ ▒   ▒▒ ░
+#  ░ ░  ░   ░░   ░   ░   ▒   ░         ░░░ ░ ░   ░ ░    ░   ▒
+#    ░       ░           ░  ░░ ░         ░         ░  ░     ░  ░
+#  ░                         ░
+#                                                    for Omarchy
+#
+mode                                             = "dark"
+#
+# VSCode Dracula Extended Colours
+# Must start with longer numbers else the smaller numbers can split them.
+21222c80_editor_foldbackground                   = "#21222c80"
+44475a70_editorgroup_dropbackground              = "#44475a70"
+50fa7b20_diffeditor_insertedtextbackground       = "#50fa7b20"
+50fa7b50_editor_wordhighlightstrongbackground    = "#50fa7b50"
+50fa7b60_extensionbutton_hoverbackground         = "#50fa7b60"
+50fa7b80_editoroverviewruler_added               = "#50fa7b80"
+50fa7b90_merge_currentheaderbackground           = "#50fa7b90"
+8be9fd50_editor_wordhighlightbackground          = "#8be9fd50"
+8be9fd80_editoroverviewruler_modified            = "#8be9fd80"
+bd93f910_activitybar_activebackground            = "#bd93f910"
+bd93f915_editor_rangehighlightbackground         = "#bd93f915"
+bd93f990_merge_incomingheaderbackground          = "#bd93f990"
+ea459110_editor_rangeHighlightBackground         = "#ea459110"
+ea459115_editor_wordHighlightTextBackground      = "#ea459115"
+ea459120_editor_selectionHighlightBackground     = "#ea459120"
+ea459130_editor_wordHighlightStrongBackground    = "#ea459130"
+ea459140_editor_selectionHighlightBorder         = "#ea459140"
+ea459160_list_focusOutline                       = "#ea459160"
+ea459180_focusBorder                             = "#ea459180"
+f1fa8c80_peekviewresult_matchhighlightbackground = "#f1fa8c80"
+ff555550_diffeditor_removedtextbackground        = "#ff555550"
+ff555580_editoroverviewruler_error               = "#ff555580"
+ff79c680_tab_activebordertop                     = "#ff79c680"
+ffb86c80_editoroverviewruler_warning             = "#ffb86c80"
+ffffff1a_editorwhitespace_foreground             = "#ffffff1a"
+ffffff40_editor_findmatchhighlightbackground     = "#ffffff40"
+ffffff45_editorindentguide_activebackground      = "#ffffff45"
+#
+# region MARK: Omarchy Colours
+# Dracula semantic palette for Omarchy v4.
+# First prio, get all Omarchy names.
+accent                                           = "#bd93f9"    # Purple
+selection                                        = "#44475a"    # Text selection
+muted                                            = "#6272a4"    # Comment / Current Line
+#
+background                                       = "#282a36"
+dark_background                                  = "#21222c"
+darker_background                                = "#191a21"
+lighter_background                               = "#424450"
+#
+bright_foreground                                = "#ffffff"
+dark_foreground                                  = "#6272a4"
+foreground                                       = "#f8f8f2"
+light_foreground                                 = "#f8f8f2"
+#
+blue                                             = "#bd93f9"
+brown                                            = "#A39514"    # Warnings, notifications
+cyan                                             = "#8be9fd"    # Classes, types, support, regex
+green                                            = "#50fa7b"    # Functions, methods, inherited classes
+magenta                                          = "#ff79c6"    # Keywords, storage types
+orange                                           = "#ffb86c"    # Numbers, constants, booleans
+red                                              = "#ff5555"    # Errors, warnings, deletion
+yellow                                           = "#f1fa8c"
+#
+bright_blue                                      = "#d6acff"    # AnsiBrightBlue
+bright_cyan                                      = "#a4ffff"    # AnsiBrightCyan
+bright_green                                     = "#69ff94"    # AnsiBrightGreen
+bright_magenta                                   = "#ff92df"    # AnsiBrightMagenta
+bright_red                                       = "#ff6e6e"    # AnsiBrightRed
+bright_yellow                                    = "#ffffa5"    # AnsiBrightYellow
+#
+# region MARK: ANSI
+# Ansi Colour Palette (Dracula spec)
+# AnsiBlack                                        = "#21222c" # dark_background
+# AnsiRed                                          = "#ff5555" # red
+# AnsiGreen                                        = "#50fa7b" # green
+# AnsiYellow                                       = "#f1fa8c" # yellow
+# AnsiBlue                                         = "#bd93f9" # blue
+# AnsiMagenta                                      = "#ff79c6" # magenta
+# AnsiCyan                                         = "#8be9fd" # cyan
+# AnsiWhite                                        = "#f8f8f2" # foreground
+# AnsiBrightBlack                                  = "#6272a4" # dark_foreground
+# AnsiBrightRed                                    = "#ff6e6e" # bright_red
+# AnsiBrightGreen                                  = "#69ff94" # bright_green
+# AnsiBrightYellow                                 = "#ffffa5" # bright_yellow
+# AnsiBrightBlue                                   = "#d6acff" # bright_blue
+# AnsiBrightMagenta                                = "#ff92df" # bright_magenta
+# AnsiBrightCyan                                   = "#a4ffff" # bright_cyan
+# AnsiBrightWhite                                  = "#ffffff" # bright_foreground
+# endregion
+#
+# region MARK: Dracula
+# Palette (Dracula spec)
+background_light                                 = "#343746"
+# endregion
+
+# Rest of dracula to cover for others creativity.
+# Many of these cant be reached, but is there for me.
+#
+# region MARK: Reverse UI
+# Colour Palette (Alias)
+light_background                          = "#343746"             # spec: Background Light
+# endregion
+#
+# region MARK: Functional Colours
+# (Dracula spec)
+functional_red                            = "#de5735"             # Critical actions, alerts
+# functional_orange                                = "#a39514"             # Warnings, notifications
+functional_green                          = "#089108"             # Success states
+functional_cyan                           = "#0081d6"             # Information, links
+functional_purple                         = "#815cd6"             # Focus indicators
+# endregion
+#
+# region MARK: Colour Palette
+# (Dracula spec)
+# current_line                                     = "#6272a4"             # Semantic current line highlight token
+# comment                                          = "#6272a4"             # Comments, disabled code
+# purple                                           = "#bd93f9"             # Instance reserved words, constants
+pink                                      = "#ff79c6"             # Keywords, storage types
+# endregion
+#
+# region MARK: Cursor
+# Dracula UI Elements
+LineHighlightColor                        = "#353747"             # Line-highlight
+NonTextCharacterColor                     = "#3e404a"             # Invisible
+# WhiteColor                                       = "#ffffff"             # White
+TabDropBackgroundColor                    = "#343746"             # Draggable
+# BackgroundColorLighter                           = "#424450"             # Lighter background
+BackgroundColorLight                      = "#343746"             # Light background
+# BackgroundColorDark                              = "#21222c"             # Dark background
+# BackgroundColorDarker                            = "#191a21"             # Darker background
+# endregion
+#
+# region MARK: VSCode
+# Dracula Extended Colors
+# Theme Color (Reference: https://code.visualstudio.com/api/references/theme-color)
+# 191a21_breadcrumbpicker_background               = "#191a21"
+# 21222c_debugtoolbar_background                   = "#21222c"
+# 282a36_breadcrumb_background                     = "#282a36"
+2d2d31_editor_lineHighlightBackground     = "#2d2d31"
+343746_activitybar_background             = "#343746"
+# 424450_editor_selectionhighlightbackground       = "#424450"
+# 44475a_badge_background                          = "#44475a"
+# 50fa7b_snippetfinaltabstophighlightborder        = "#50fa7b"
+616163_editor_lineHighlightBorder         = "#616163"
+# 6272a4_activitybar_inactiveforeground            = "#6272a4"
+69ff94_terminal_ansibrightgreen           = "#69ff94"
+# 8be9fd_editorbrackethighlight_foreground3        = "#8be9fd"
+a4ffff_terminal_ansibrightcyan            = "#a4ffff"
+# bd93f9_editorbrackethighlight_foreground5        = "#bd93f9"
+# d6acff_terminal_ansibrightblue                   = "#d6acff"
+f1fa8c_terminal_ansiyellow                = "#f1fa8c"
+# f8f8f2_activitybar_foreground                    = "#f8f8f2"
+ff5555_editorbrackethighlight_unexpected  = "#ff5555"
+ff6e6e_terminal_ansibrightred             = "#ff6e6e"
+ff79c6_activitybarbadge_background        = "#ff79c6"
+ff92df_terminal_ansibrightmagenta         = "#ff92df"
+ffb86c_editorbrackethighlight_foreground6 = "#ffb86c"
+ffffa5_terminal_ansibrightyellow          = "#ffffa5"
+# ffffff_terminal_ansibrightwhite                  = "#ffffff"
+## endregion
+#
+# region MARK: Omarchy
+# Color TOML Extended
+active_border_color                       = "#815cd6"             # Focus indicators
+active_tab_background                     = "#0081d6"             # Information, links
+# cursor                                           = "#f8f8f2"             # spec: Foreground
+hyprland_active_border                    = "cyan blue 45deg"
+hyprland_inactive_border                  = "rgba(68,71,90,0.8)"
+# selection_background                             = "#44475a"
+# selection_foreground                             = "#f8f8f2"             # spec: Foreground
+
+# hyprland_inactive_border                         = "rgba(424450aa)"  # trying hex, Must be in rgba hex, not decimal "rgb(66, 68, 80)"
+# Eftersom färgskalan blev inverterad så vänder vi på steken.
+# "rgba(8, 145, 8, 238)"    => rgb(255, 146, 223)
+# "rgba(40, 177, 29, 238)"  => rgb(223, 114, 202)
+# hyprland_active_border = "rgba(df72caee) rgba(ff92dfee)"  # Must be in rgba hex, not decimal = "rgba(8, 145, 8, 238) rgba(40, 177, 29, 238)"
+# endregion
+#
